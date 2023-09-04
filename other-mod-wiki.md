@@ -1,1 +1,1 @@
-SSW: [https://ssw-mod.fandom.com/wiki/The_Sun_Shining_on_the_World_Wiki](SSW)
+[The Sun Shining on the World](https://ssw-mod.fandom.com/)
