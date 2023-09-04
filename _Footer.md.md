@@ -1,1 +1,1 @@
-<p align="right">_这里是页脚_</p>
+<p align="right">这里是页脚</p>
